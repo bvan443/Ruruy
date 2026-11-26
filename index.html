@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070706">
+<title>أوتار رورو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><span class="brand">THE STRINGS OF RORO</span><button class="snd" id="snd">♫ الصوت</button></header>
+<main>
+<section class="sec hero" id="s1">
+ <div>
+  <h1>أوتار رورو</h1>
+  <div class="latin">THE STRINGS OF RORO</div>
+  <p class="lead">«حين يهدأ الإيقاع، تصبح الموسيقى مساحةً للسكينة»</p>
+  <button class="cta" id="begin">ابدئي الاستماع</button>
+ </div>
+</section>
+
+<section class="sec hidden" id="s2">
+ <div class="eb">02 — أوتار الراحة</div>
+ <h2>حرّكي القوس</h2>
+ <p class="hint" id="hint">حرّكي القوس بهدوء فوق الأوتار، لتظهر الكلمات تباعاً</p>
+ <div class="stage" id="vstage" tabindex="0" aria-label="كمان ثلاثي الأبعاد: حرّكي القوس عبر الأوتار">
+  <div class="beam"></div><canvas id="cv"></canvas>
+ </div>
+ <div class="pg" id="pg"><i></i><i></i><i></i><i></i></div>
+ <div id="verses" aria-live="polite"></div>
+</section>
+
+<section class="sec hidden" id="s3">
+ <div class="eb">03 — اختاري نغمتك</div>
+ <h2>اختاري الحالة</h2>
+ <p class="hint">لكل نغمة مساحة مختلفة</p>
+ <div class="rhy">
+  <button class="rb" data-k="calm"><b>هدوء</b><span>مساحة من الهدوء</span></button>
+  <button class="rb" data-k="smile"><b>ابتسامة</b><span>لحظة خفيفة</span></button>
+  <button class="rb" data-k="mis"><b>تهمة</b><span>موقف طريف</span></button>
+ </div>
+ <div class="res" id="res" aria-live="polite"></div>
+ <button class="cta hidden" id="toEnd">إلى الخاتمة</button>
+</section>
+
+<section class="sec hidden" id="s4">
+ <div class="eb">04 — الخاتمة</div>
+ <p class="fin fade" style="animation-delay:.8s">إلى رُقيّة</p>
+ <p class="soft fade" style="animation-delay:3s">أنتِ أجمل ما في حياتي، وما أحب أن أراكِ حزينةً.<br>أتمنى أن يزول ما في خاطركِ، وأن ترضي؛ فابتسامتكِ تعني لي الكثير.</p>
+ <div class="sig fade" style="animation-delay:5s">— Falah</div>
+ <button class="cta fade" id="again" style="animation-delay:6s">أعيدي العزف</button>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
